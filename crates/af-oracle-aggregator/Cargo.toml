@@ -94,8 +94,8 @@ tokio            = { version = "1", features = ["full"] }
 tokio-test       = "0.4"
 
 [[example]]
-name              = "price-feeds"
-path              = "examples/price_feeds.rs"
+name              = "pfs"
+path              = "examples/pfs.rs"
 required-features = ["graphql"]
 
 [[example]]
