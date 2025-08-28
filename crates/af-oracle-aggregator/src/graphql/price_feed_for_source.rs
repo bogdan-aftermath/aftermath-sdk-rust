@@ -5,7 +5,6 @@ use sui_gql_client::queries::{Error as QueryError, GraphQlClientExt as _};
 
 use crate::PriceFeed;
 
-
 type Key = crate::price_feed_storage::PriceFeedKey;
 
 pub(crate) async fn query<C>(

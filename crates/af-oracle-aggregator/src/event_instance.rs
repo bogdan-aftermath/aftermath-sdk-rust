@@ -16,7 +16,7 @@ macro_rules! event_instance {
     ($Enum:ident {
         $($variant:ident),+ $(,)?
     }) => {
-        /// An AfOracle event instance of any kind.
+        /// An AftermathOracleAggregator event instance of any kind.
         // WARN: do not add serde to the below. Since the enum has to remain sorted, adding a
         // variant may change the 'index' of the others, and some serialization formats (e.g., BCS)
         // use the variants' indices; so backwards compatibility could be broken.

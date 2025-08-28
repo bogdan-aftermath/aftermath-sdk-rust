@@ -1,5 +1,5 @@
 [package]
-description = "Move types for Aftermath's `AfOracle` package"
+description = "Move types for Aftermath's `AftermathOracleAggregator` package"
 name        = "af-oracle-aggregator"
 version     = "0.1.0"
 

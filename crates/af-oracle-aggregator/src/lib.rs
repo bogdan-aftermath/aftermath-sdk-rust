@@ -1,6 +1,6 @@
 #![cfg_attr(all(doc, not(doctest)), feature(doc_auto_cfg))]
 
-//! Move types for Aftermath's `AfOracle` package
+//! Move types for Aftermath's `AftermathOracleAggregator` package
 
 use af_sui_types::Address;
 use sui_framework_sdk::object::{ID, UID};
@@ -14,7 +14,7 @@ pub mod graphql;
 
 // Main package types
 pub use self::price_feed::PriceFeed;
-pub use self::price_feed_storage::PriceFeedStorage;
+pub use self::price_feed_storage::{PriceFeedKey, PriceFeedStorage};
 
 /// Dynamic field storing a [`PriceFeed`].
 pub type PriceFeedDf = Field<price_feed_storage::PriceFeedKey, PriceFeed>;
@@ -40,7 +40,7 @@ af_sui_pkg_sdk::sui_pkg_sdk!(oracle_aggregator {
             version: u64,
 
             active_assistants: vector<ID>,
-}
+        }
     }
 
     module price_feed_storage {
@@ -81,7 +81,6 @@ af_sui_pkg_sdk::sui_pkg_sdk!(oracle_aggregator {
             price_feed_storage_id: ID,
             symbol: String,
         }
-
 
         struct AddedAuthorization has copy, drop {
             source_wrapper_id: ID,
